@@ -893,6 +893,9 @@ typewriter
     .typeString('Fresh Food, Happy Campus!')
     .pauseFor(1500)
     .deleteAll()
+    .typeString('Delicious Meals, Just a Click Away!')
+    .pauseFor(1500)
+    .deleteAll()
     .start();
     // Particles.js Background Animation
 
