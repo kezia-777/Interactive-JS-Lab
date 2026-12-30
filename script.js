@@ -481,6 +481,7 @@ let shoppingCart = [];
 
 
 // 1. Display food items dynamically
+
 function displayFoodMenu(items = canteenMenu) {
 
     const foodContainer = document.getElementById("foodItems");
@@ -493,6 +494,13 @@ function displayFoodMenu(items = canteenMenu) {
 
         foodCard.className = "food-card";
 
+        // Vanilla Tilt attributes
+        foodCard.setAttribute("data-tilt", "");
+        foodCard.setAttribute("data-tilt-max", "15");
+        foodCard.setAttribute("data-tilt-speed", "400");
+        foodCard.setAttribute("data-tilt-glare", "");
+        foodCard.setAttribute("data-tilt-max-glare", "0.3");
+
         foodCard.innerHTML = `
             <h3>${item.name}</h3>
             <p>Price: ₹${item.price}</p>
@@ -502,6 +510,15 @@ function displayFoodMenu(items = canteenMenu) {
         `;
 
         foodContainer.appendChild(foodCard);
+
+        // Initialize Vanilla Tilt
+        VanillaTilt.init(foodCard, {
+            max: 15,
+            speed: 400,
+            glare: true,
+            "max-glare": 0.3,
+            scale: 1.03
+        });
 
     });
 
@@ -951,3 +968,4 @@ particlesJS("particles-js", {
 
     "retina_detect": true
 });
+
