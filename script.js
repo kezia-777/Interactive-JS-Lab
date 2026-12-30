@@ -858,4 +858,96 @@ function placeOrder() {
 document.getElementById("cart").addEventListener("itemAdded", function() {
     console.log("Cart updated: New item added!");
 });
+// Typewriter.js Animation
 
+const typewriter = new Typewriter('#typewriter', {
+    loop: true,
+    delay: 75,
+    deleteSpeed: 50
+});
+
+typewriter
+    .typeString('Welcome to RGUKT Canteen!')
+    .pauseFor(1500)
+    .deleteAll()
+    .typeString('Order Your Favourite Food!')
+    .pauseFor(1500)
+    .deleteAll()
+    .typeString('Fresh Food, Happy Campus!')
+    .pauseFor(1500)
+    .deleteAll()
+    .start();
+    // Particles.js Background Animation
+
+particlesJS("particles-js", {
+    "particles": {
+        "number": {
+            "value": 60,
+            "density": {
+                "enable": true,
+                "value_area": 800
+            }
+        },
+
+        "color": {
+            "value": "#f18b65"
+        },
+
+        "shape": {
+            "type": "circle"
+        },
+
+        "opacity": {
+            "value": 0.6
+        },
+
+        "size": {
+            "value": 3
+        },
+
+        "line_linked": {
+            "enable": true,
+            "distance": 150,
+            "color": "#f18b65",
+            "opacity": 0.4,
+            "width": 1
+        },
+
+        "move": {
+            "enable": true,
+            "speed": 2,
+            "direction": "none",
+            "random": false,
+            "straight": false,
+            "out_mode": "out"
+        }
+    },
+
+    "interactivity": {
+        "detect_on": "canvas",
+
+        "events": {
+            "onhover": {
+                "enable": true,
+                "mode": "grab"
+            },
+
+            "onclick": {
+                "enable": true,
+                "mode": "push"
+            }
+        },
+
+        "modes": {
+            "grab": {
+                "distance": 140
+            },
+
+            "push": {
+                "particles_nb": 4
+            }
+        }
+    },
+
+    "retina_detect": true
+});
